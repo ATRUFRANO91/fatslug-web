@@ -32,3 +32,13 @@ li{margin:5px 0}
 footer{border-top:1px solid rgba(255,255,255,.07);color:#8fb29b;font-size:14px}
 footer .in{max-width:1040px;margin:0 auto;padding:22px 18px 34px;display:flex;flex-wrap:wrap;gap:8px 18px}
 footer a{color:#cfe6d6}
+@media (max-width:700px){
+  .top{position:static}
+  .top .in{gap:8px 12px;padding:10px 14px}
+  .brand{font-size:17px}.brand img{width:32px;height:32px}
+  .play{margin-left:auto;padding:7px 14px;font-size:14px}
+  .top nav{order:3;flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;gap:16px;padding-bottom:2px;scrollbar-width:none}
+  .top nav a{white-space:nowrap;font-size:14px}
+  main{padding:24px 16px 48px}
+  body{font-size:16px}
+}
