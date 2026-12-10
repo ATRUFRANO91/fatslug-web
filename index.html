@@ -44,6 +44,10 @@
     #rotate { display: none; position: fixed; inset: 0; z-index: 5; align-items: center; justify-content: center; text-align: center; padding: 24px;
       font-family: system-ui, sans-serif; color: #fff; background: #12261a; font-size: 20px; }
     @media (orientation: portrait) and (max-width: 820px) { #rotate { display: flex; } }
+    #loader .intro { max-width: min(86vw, 620px); text-align: center; line-height: 1.5; opacity: .75; font-size: clamp(13px, 2.1vmin, 16px); }
+    #loader .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; font-size: clamp(13px, 2.1vmin, 16px); }
+    #loader .links a { color: #ffd23f; text-decoration: none; }
+    #loader .links a:hover { text-decoration: underline; }
     #err { color: #ff8f7f; max-width: 80vw; text-align: center; }
     @keyframes bob { 50% { transform: translateY(-8px); } }
   </style>
@@ -58,6 +62,8 @@
     <p class="tag">Slither, eat, slime. Free online slither game.</p>
     <div id="bar"><div id="fill"></div></div>
     <p id="status">Loading the slime...</p>
+    <p class="intro">Eat garden snacks to grow, drop toxic slime to ambush other slugs, and don't bump your head. Play Classic, Slime Royale or Coin Rush on five maps, collect 100 skins, hats and pets, and climb the global ranks.</p>
+    <nav class="links"><a href="/how-to-play.html">How to play</a><a href="/modes.html">Modes &amp; maps</a><a href="/skins.html">Skins &amp; shop</a><a href="/tips.html">Tips</a><a href="/updates.html">Updates</a><a href="/about.html">About</a></nav>
   </div>
   <div id="rotate">Turn your phone sideways to play FAT SLUG 🐌</div>
   <!-- Ads: Google AdSense H5 Games Ads. OFF until AdSense approves fatslug.com.
@@ -112,6 +118,6 @@
     };
     document.body.appendChild(script);
   </script>
-  <noscript><h2>FAT SLUG: Slither, Eat, Slime</h2><p>FAT SLUG is a free slither game. Slither around the arena, eat garden snacks to grow fat, and drop toxic slime to ambush other slugs. Modes: Classic, Slime Royale and Coin Rush. Five maps, hats, pets and private rooms with friends. Turn on JavaScript to play.</p></noscript>
+  <noscript><h2>FAT SLUG: Slither, Eat, Slime</h2><p>FAT SLUG is a free slither game. Slither around the garden, eat snacks to grow fat, and drop toxic slime to ambush other slugs. Modes: Classic, Slime Royale and Coin Rush. Five maps, 100 skins, hats, pets and private rooms with friends. Turn on JavaScript to play.</p><p><a href="/how-to-play.html">How to play</a> · <a href="/modes.html">Modes and maps</a> · <a href="/skins.html">Skins and shop</a> · <a href="/tips.html">Tips</a> · <a href="/updates.html">Updates</a> · <a href="/about.html">About</a></p></noscript>
 </body>
 </html>
